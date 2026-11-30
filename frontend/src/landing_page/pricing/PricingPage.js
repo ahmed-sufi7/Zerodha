@@ -1,13 +1,13 @@
 import React from "react";
 import Hero from "./Hero";
 import Brokerage from "./Brokerage";
-import NavBar from "../Navbar";
-import Footer from "../Footer";
+import OpenAccount from "../OpenAccount.js";
 
 function PricingPage() {
   return (
     <>
       <Hero />
+      <OpenAccount />
       <Brokerage />
     </>
   );
