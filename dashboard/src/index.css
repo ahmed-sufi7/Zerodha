@@ -739,6 +739,9 @@ hr {
   font-weight: 400;
   font-size: 0.8rem;
   border: 0.7px solid #4184f3;
+  padding: 5px 10px;
+  margin-right: 10px;
+  border-radius: 5px;
 }
 
 .sell {
@@ -747,11 +750,17 @@ hr {
   font-weight: 400;
   font-size: 0.8rem;
   border: 0.7px solid #ff5722;
+  padding: 5px 10px;
+  margin-right: 10px;
+  border-radius: 5px;
 }
 
 .action {
   background-color: #fff;
   border: 0.7px solid #9b9b9b;
+  padding: 5px 10px;
+  margin-right: 10px;
+  border-radius: 5px;
 }
 
 .icon {
