@@ -1,7 +1,17 @@
+require("dotenv").config();
+
 const express = require("express");
+const mongoose = require("mongoose");
+
+require("node:dns").setServers(["10.69.202.143"]);
+const PORT = process.env.PORT || 3002;
+const uri = process.env.MONGO_URL;
+
 
 const app = express();
 
-app.listen(3002, ()=>{
-    console.log("App is listening to port 3002")
-})
+app.listen(PORT, () => {
+  console.log("App is listening");
+  mongoose.connect(uri);
+  console.log("DB Connected")
+});
