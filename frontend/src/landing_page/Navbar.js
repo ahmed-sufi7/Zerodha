@@ -30,9 +30,9 @@ function NavBar() {
           <form className="d-flex" role="search">
             <ul className="navbar-nav mb-lg-0">
               <li className="nav-item">
-                <Link className="nav-link active" aria-current="page" to="/signup">
+                <a className="nav-link active" aria-current="page" href={process.env.REACT_APP_DASHBOARD_URL} target="_blank">
                   Signup
-                </Link>
+                </a>
               </li>
               <li className="nav-item">
                 <Link className="nav-link active" aria-current="page" to="/about">
