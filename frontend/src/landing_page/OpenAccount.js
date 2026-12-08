@@ -1,9 +1,5 @@
 import React from "react";
 
-const handleDashboardClick = () => {
-  window.location.assign(process.env.REACT_APP_DASHBOARD_URL);
-};
-
 function OpenAccount() {
   return (
     <div className="container p-5 mb-5">
@@ -13,13 +9,15 @@ function OpenAccount() {
           Modern platforms and apps, ₹0 investments, and flat ₹20 intraday and
           F&O trades.
         </p>
-        <button
+        <a
           className="p-2 btn btn-primary fs-5 mb-5 "
           style={{ width: "20%", margin: "0 auto" }}
-          onClick={handleDashboardClick}
+          href={process.env.REACT_APP_DASHBOARD_URL}
+          target="_blank"
+          rel="noopener noreferrer"
         >
           Sign up now
-        </button>
+        </a>
       </div>
     </div>
   );
