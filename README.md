@@ -23,8 +23,6 @@ Zerodha Clone is a responsive, full-stack trading platform that recreates the co
 
 This repository demonstrates practical experience across frontend development, component architecture, API integration, database modeling, and responsive UI implementation.
 
-> **Educational project:** This application is a clone created for learning and portfolio purposes. It is not an official Zerodha product and does not execute real trades or move real funds.
-
 ---
 
 ## Key Features
